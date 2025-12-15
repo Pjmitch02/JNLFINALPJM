@@ -1,0 +1,64 @@
+body {
+  font-family: "Arial", Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background: #f8f9fb;
+  color: #222;
+}
+
+h1, h2, h3 {
+  font-family: "Georgia", serif;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color:white;
+  background: #009CDE;
+}
+
+.bang {
+  text-align: center;
+}
+
+body{
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+
+h3.bang {
+  font-size: 1.2rem;
+  color: #black;
+  margin-top: -10px;
+  font-weight: bold;
+
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr; 
+  }
+
+  body {
+    padding: 0 10px;
+  }
+}
+
+
+
+
+
+
+
+
